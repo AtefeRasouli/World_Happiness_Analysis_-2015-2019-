@@ -1,5 +1,3 @@
-# World_Happiness_Analysis_-2015-2019-
-Exploratory data analysis (EDA) of the World Happiness Report (2015–2019) using Python, Pandas, Matplotlib, and Seaborn.
 # World Happiness Report Analysis (2015–2019)
 
 An exploratory data analysis (EDA) project examining global happiness scores and key contributing factors across 150+ countries from 2015 to 2019.
